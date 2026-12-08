@@ -10,8 +10,8 @@ Inside of sauna hot room with attached sensors. Sauna heater left, benches cente
 | ------------------------------------- | ----------------------------------------------------------------------- | -------------------------- |
 | Give the same answer when repeated    | Coefficient of variation (CV) of heat-up time between runs of one setup | Under 5%                   |
 | Critical point to monitor data        | Customer need                                                           | customer seat location     |
-| Detect a real setup change            | Welch t-test against Baseline                                           | $p<0.05$ for a real effect |
-| Measure the height and weather effect | $R^2$ of heat-up time vs. outdoor temperature, and height               | $R^2 \ge 0.8$              |
+| Detect a real setup change            | Welch t-test against Baseline                                           | p < 0.05 for a real effect |
+| Measure the height and weather effect | R² of heat-up time vs. outdoor temperature, and height                  | R² ≥ 0.8                   |
 | Be repeatable by someone else         | Written manual and analysis code                                        | Complete hand-off package  |
 | Stay within budget                    | Equipment cost                                                          | $300 or less               |
 
@@ -32,10 +32,10 @@ Sensor 12 measuring changing room temperature
 
 | Objective                             | Target           | Result from 12 runs                                        | Verdict        |
 | ------------------------------------- | ---------------- | ---------------------------------------------------------- | -------------- |
-| Repeatable tests                      | CV under $5\%$   | 28 of 40 sensor-setup pairs; average 4.4% (1)              | Most tests met |
+| Repeatable tests                      | CV under 5%      | 28 of 40 sensor-setup pairs; average 4.4% (1)              | Most tests met |
 | Critical point to monitor data        | customer need    | Data collection relevant to customer need (2)              | Met            |
-| Detect a real setup change            | $p<0.05$         | Baseline versus open vent (3), door entries (4), towel (5) | Met            |
-| Measure the weather and height effect | $R^2 \ge 0.8$    | best weather $R^2$ was 0.78 (6), height 0.63 (7)           | Not met        |
+| Detect a real setup change            | p<0.05           | Baseline versus open vent (3), door entries (4), towel (5) | Met            |
+| Measure the weather and height effect | R² ≥ 0.8         | best weather R² was 0.78 (6), height 0.63 (7)              | Not met        |
 | Repeatable procedure                  | Hand-off package | Manual (Appendix A) (8) and Python notebook (9)            | Met            |
 | Stay within budget                    | $300 or less     | $170 (10)                                                  | Met            |
 
