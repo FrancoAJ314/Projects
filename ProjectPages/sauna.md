@@ -23,8 +23,11 @@ We created 4 different testing configurations to assess the impact of 3 differen
 ## Placement of 12 thermocouples
 ![Spinning sauna model with sensor locations](sauna-animation.webp)
 Sensors 1 - 3 monitoring the stove's behavior
+
 Sensors 4 - 7 and 9 - 11 measuring what users will be feeling from different bench seats
+
 Sensor 8 measuring outside temperature
+
 Sensor 12 measuring changing room temperature
 
 ---
