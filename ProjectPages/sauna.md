@@ -21,7 +21,7 @@ We created 4 different testing configurations to assess the impact of 3 differen
 ![Twelve Runs in Four Setups, One Change at a Time](Lamppa-test-configs.webp)
 
 ## Placement of 12 thermocouples
-![Spinning sauna model with sensor locations](sauna-animation.webp)
+![Spinning sauna model with sensor locations](sauna-inside)
 Sensors 1 - 3 monitoring the stove's behavior
 Sensors 4 - 7 and 9 - 11 measuring what users will be feeling from different bench seats
 Sensor 8 measuring outside temperature
