@@ -1,6 +1,6 @@
 # Sauna Heat-Up Testing For Lamppa's Electric Sauna
 ![How the problem statement came about](Lamppa-problem-statement.webp)
-![Inside of sauna](saua-inside.png)
+![Inside of sauna](sauna-inside.png)
 Inside of sauna hot room with attached sensors. Sauna heater left, benches center, camera in door frame
 
 ---
@@ -21,7 +21,7 @@ We created 4 different testing configurations to assess the impact of 3 differen
 ![Twelve Runs in Four Setups, One Change at a Time](Lamppa-test-configs.webp)
 
 ## Placement of 12 thermocouples
-![Spinning sauna model with sensor locations](sauna-inside)
+![Spinning sauna model with sensor locations](sauna-animation.webp)
 Sensors 1 - 3 monitoring the stove's behavior
 Sensors 4 - 7 and 9 - 11 measuring what users will be feeling from different bench seats
 Sensor 8 measuring outside temperature
